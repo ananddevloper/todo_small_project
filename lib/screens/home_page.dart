@@ -38,8 +38,7 @@ class _TodSmallProjectState extends State<TodSmallProject> {
                   );
                 },
                 separatorBuilder: (context, index) =>
-                    Divider(color: Colors.transparent),
-                
+                    Divider(color: Colors.transparent),                
                 itemCount: listDesign.length,
               ),
             ),
@@ -62,7 +61,6 @@ class _TodSmallProjectState extends State<TodSmallProject> {
                     TodoModal desigenObject = TodoModal(title: rahul, updateValue: false );
                     listDesign.add(desigenObject);
                     textController.clear();
-
                     setState(() {});
                   },
                   icon: Icon(Icons.add, size: 40),
@@ -133,3 +131,5 @@ class _TodSmallProjectState extends State<TodSmallProject> {
     );
   }
 }
+
+
